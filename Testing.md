@@ -16,5 +16,5 @@ By convention, tests are placed in the `test` folder directly in the package roo
 
 ## Test runner
 
-The test runner currently does not work. See https://github.com/LivelyKernel/lively.next/issues/219.
+The test runner currently does not work in CI. See https://github.com/LivelyKernel/lively.next/issues/219.
 
