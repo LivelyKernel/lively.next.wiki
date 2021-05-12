@@ -129,7 +129,7 @@ connect(switch, 'toggle', lamp, 'brightness', { updater:
 ```
 
 # Signals
-Connections are only triggered _after_ a specific source method has executed. Signals provide a way to set off custom "events" on an object which could trigger a bounded connection. This can be used to trigger connections at a time when they couldn't be triggered otherwise, e.g. at the beginning of a method.  
+Connections are only triggered _after_ a specific source method has executed. Signals provide a way to set off custom "events" on an object which could trigger a bounded connection. This can be used to trigger connections at a time when they couldn't be triggered otherwise, e.g. at the beginning of a method. Signals support up to one argument.  
 Signals are also part of `lively.bindings`.
 
 ```js
@@ -137,7 +137,7 @@ import { connect, signal } from 'lively.bindings';
 
 class Window {
     close() {
-        signal(this, 'onClose');  // signal 'onClose' on this window, bounded connections will be executed before continuation
+        signal(this, 'onClose', this.status);  // signal 'onClose' on this window, bounded connections will be executed before continuation
         // clean up
         // ...
     }
