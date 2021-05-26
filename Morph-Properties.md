@@ -101,3 +101,7 @@ class ExampleMorph extends Morph {
    }
 }
 ```
+
+### Initialization and deserialization
+
+When using the `initialize` keyword, the initialize behavior will be executed anew. This happens before any other values are set and does not respect the `after` keyword. That is why one has to make sure that `initialize` functions do not require additional state that may not be supplied at runtime.
