@@ -32,8 +32,10 @@
 ```
 - if `isObjectPackage` is set to `true` the package gets also serialized while false says that it can be found on the server
 - lively first looks whether packages are core packages or whether they are thirdparty packages
-- therefore it looks the packages up in lively.installer/packages-config.json
+- therefore it looks the packages up in `lively.installer/packages-config.json`
+- just insert your package name there
 - it is important to write the package name there while the repourl is not used at the moment
 - now you only need write `import {name} from '[packagename]'` in all of your code
 - AND the world can be saved and no package information is missing!! :+1: 
+
 
