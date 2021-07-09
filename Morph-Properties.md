@@ -37,7 +37,7 @@ descriptor: {
 }
 ```
 
-## Property inheritence
+## Property inheritance
 Properties of superclasses get inherited, but any property definition in a class overwrites the property definition in the superclass.  
 **Recommendation:** Only add new properties in a class, don't overwrite properties. If you need to add functionality to a property in a subclass, [connect that property with a method](Bindings-in-Lively). Take layout as example:
 
