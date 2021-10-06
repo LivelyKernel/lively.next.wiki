@@ -1,3 +1,7 @@
+# Composing UIs with Morphic
+
+# Properties
+
 To serialize properties of a morph, use the properties. These are declared in the method:
 ```js
 static get properties () {
