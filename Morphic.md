@@ -133,4 +133,5 @@ For one complex behaviour can be difficult to manage for designers who assemble 
 
 Furthermore binding complex domain models to particular subclasses of morphs can become inconvenient when we want to alter the structure of the UI. 
 >Why? just move the type: CustomClass to a different part of the code/scene graph. Done. What if I tie the custom class to a rather peculiar morph type such as Text? Just don't do it. It's a bad design decision. Fullstop.
+
 Also there is a bunch of model specific convenience code that we want to combine in an abstract model superclass that would then need to inherit from a particular Morph class that could never be changed. Defining local methods that override morphic specific ones can also be an issue.
