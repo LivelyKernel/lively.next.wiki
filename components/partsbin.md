@@ -1,3 +1,1 @@
 The component browser will provide a parts-bin like workflow. However, what was neat about the parts-bin was that it was like a box of candy. To emulate this, we should create a public repo hosted on github, in which reasonably well working components can be shared.
-Making this a real lively project probably is not the best idea, since we currently only allow one project to be opened at any given time.
-Maybe it should be a git submodule?
