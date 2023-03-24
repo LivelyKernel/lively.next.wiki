@@ -1,5 +1,7 @@
 # 2023-03-23
 
+_Wir entdecken Probleme mit anonymen Morphs und deren Submorphs in Komponentendefinitionen, erwägt eine Query-Language für Submorphs und berücksichtigt dabei den "gitbaren" Output der direkten Manipulation sowie die Komplexität der Reconciliation._
+
 ## Kontext 
 
 Robin stellt fest, dass "anonyme Morphs" in Komponentendefinitionen, wie wir sie vor kurzem erlaubt haben, programmatisch selbst nicht in Ableitungen überschrieben werden können. Schlimmer kommt noch hinzu, dass auch all ihre Submorphs für programmatische Überschreibungen nicht mehr in Frage kommen, da das System bisher eine Navigation der Submorphs auf Namensebene erzwingt.
