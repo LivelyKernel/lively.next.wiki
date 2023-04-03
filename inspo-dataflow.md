@@ -1,6 +1,6 @@
 # 2023-04-03
 
-_Wir entdecken Probleme mit anonymen Morphs und deren Submorphs in Komponentendefinitionen, erwägt eine Query-Language für Submorphs und berücksichtigt dabei den "gitbaren" Output der direkten Manipulation sowie die Komplexität der Reconciliation._
+_Linus und Robin diskutieren die Möglichkeit, eine einfache, visuelle Code-Transformation für lively.next zu entwickeln, um neue Nutzergruppen anzusprechen und dabei verschiedene Ebenen der Transformation, Reconciliation-Ansätze und alternative Programmierstile zu berücksichtigen._
 
 ## Kontext 
 
@@ -15,4 +15,4 @@ Das nächste Level wäre eine Art "Limited Structural Editing" bei dem man direk
 Das letzte Level wäre dann eine (ChatGPT oder irgendwas anders) magische mapping technologie, die zuverlässig jede code änderung mit der visuelle repräsentation vereinbaren kann.
 
 Robin fällt noch ein, dass man auch darüber nachdenken könnte auf seitens des Codes es einfacher zu machen visuelle manipulationen in code zu transformieren.
-Interessante Ansätze sind die hier die [Polymorphic Identifiers](https://www.hpi.uni-potsdam.de/hirschfeld/publications/media/WeiherHirschfeld_2013_PolymorphicIdentifiersUniformResourceAccessInObjectiveSmalltalk_AcmDL.pdf) oder auch allgemeiner [Ideen, wie man syntaktisch vom imperativen Stil weg kommen kann.](http://hpi.uni-potsdam.de/hirschfeld/publications/media/Weiher_2020_CanProgrammersEscapeTheGentleTyrannyOfCallReturn_AcmDL.pdf). 
+Interessante Ansätze sind die hier die [Polymorphic Identifiers](https://www.hpi.uni-potsdam.de/hirschfeld/publications/media/WeiherHirschfeld_2013_PolymorphicIdentifiersUniformResourceAccessInObjectiveSmalltalk_AcmDL.pdf) oder auch allgemeiner [Ideen, wie man syntaktisch vom imperativen Stil weg kommen kann](http://hpi.uni-potsdam.de/hirschfeld/publications/media/Weiher_2020_CanProgrammersEscapeTheGentleTyrannyOfCallReturn_AcmDL.pdf). 
