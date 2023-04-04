@@ -14,7 +14,7 @@ Wir kommen zu folgenden Einsichten:
 
 **Aus 1 folgt, dass ein Nutzer einer Komponente eigentlich nicht wissen müssen sollte, dass sie ein `ViewModel` hat. Alles was von außen zugänglich sein sollte, sollte also `exposed` werden!** Im Beispiel mit dem signal von oben, macht es also Sinn, auf dem view yu signalen und nicht auf dem ViewModel.
 
-Darauf folgt aucht, dass man den `.viewModel` accessor eigentlich nie verwenden sollte.
+Darauf folgt aucht, dass man den `.viewModel` accessor eigentlich nie verwenden sollte, und auch nicht die Option `model` in einem binding anzugeben.
 
 Robin ist zu dem Eindruck gelangt, dass viele der Probleme die Rick mit den neuen komponenten hat daher kommen, dass er den ObjectEditor nicht mehr benutzen kann. Wir wollen einen bauen, der auch mit ViewModels umgehen kann. Die wichtigsten Eigenschaften des ObjectEditors waren, dass er es einfach ermöglicht hat neue Klassen zu definieren, ohne sich um Module kümmern zu müssen, und dass `this` immer sinnvoll gebunden wurde.
 
