@@ -2,6 +2,7 @@ This document is a place for us to dump feature ideas, improvements, "should do 
 
 ---
 
+- Control Panel that allows to edit config entries
 - Color Palettes, should be integrated with Projects
 - Backup old lively Instances
 - How do monorepos tackle the docs problem? We might get ideas from there, as our concept of packages collides with JSDocs
