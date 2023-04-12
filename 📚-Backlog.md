@@ -19,3 +19,4 @@ This document is a place for us to dump feature ideas, improvements, "should do 
 - Can we move the logic that applies master styling into the even dispatcher?
     - _Note_: Why do we want this again? 🤔
 - Implement Object Drawer
+- Set up CI on Apple Silicon (e.g. [here?](https://blog.codemagic.io/migrating-intel-m1-silicon/)
