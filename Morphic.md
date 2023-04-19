@@ -25,7 +25,10 @@ descriptor: {
 //   set: FUNCTION          - optional
 //   defaultValue: OBJECT   - optional, pay attention to caveats below
 //   initialize: FUNCTION   - optional, function that when present should
-//                            produce a value for the property. Run after object creation
+//                            produce a value for the property. Run after object creation.
+//                            In case a property value is already present at the point of
+//                            initialisation (either the defaultValue or a value passed to the constructor)
+//                            it is passed the the initialize() function as an argument.
 //   autoSetter: BOOL       - optional, true if not specified
 //   usePropertyStore: BOOL - optional, true if not specified.
 //   priority: NUMBER       - optional, true if not specified.
