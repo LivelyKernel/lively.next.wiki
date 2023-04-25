@@ -1,3 +1,13 @@
+# 2023-04-24
+
+Wir entfernen den "lively"-Halo aus dem Reconciliation Branch.
+
+## Kontext
+
+Frei nach Robin: Dem Halo lag die Annahme zu Grunde, dass man für eine real existierende Instanz einer Komponente, Verhalten dynamisch während des Entwicklungsprozesses (de)aktivieren möchte. In der Praxis stellt sich jedoch heraus, dass der reset, der entsteht wenn man eine neue Instanz der Komponente mit (bzw. ohne Verhalten) erzeugt wenn Verhalten (nicht) gewünscht ist, praktisch ist und man eigentlich nie auf der selben Instanz hin und her wechseln möchte.
+
+**Dies ist relevant, da das dynamische aktivieren und deaktivieren einer der Hauptgründe für die Idee der View-ViewModel Architektur war**. Die grundsätzliche Möglichkeit der Deaktivierung von Verhalten hätten wir auch mit normalen Morphklassen, die bspw. durch die default-Klassen ersetzt werden könnten, wenn man Komponenten ohne Verhalten instanziieren will. **Die View-ViewModel Architektur bringt uns also momentan vor allem noch eine sauberere Codeorganisation.**  
+
 # 2023-04-04
 
 _Wir definieren best-pratices für das Accessing von ViewModels und wollen einen neuen ObjectEditor._
