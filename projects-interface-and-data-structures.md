@@ -21,3 +21,5 @@
 ```
 
 # interface for projects
+
+- `static async listAvailableProjects ()` return an array of objects of the package.json contents of all projects in the local projects folder
