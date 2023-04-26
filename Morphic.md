@@ -21,8 +21,8 @@ return {
 You can declare a lot of things in a property:
 ```js 
 descriptor: {
-//   get: FUNCTION          - optional
-//   set: FUNCTION          - optional
+//   get: FUNCTION          - can use `getProperty('propertyname') to retrieve the value of the actual property for manipulation
+//   set: FUNCTION          - should use `setProperty('propertyname', val)` to actually store the value inside of the property
 //   defaultValue: OBJECT   - optional, pay attention to caveats below
 //   initialize: FUNCTION   - optional, function that when present should
 //                            produce a value for the property. Run after object creation.
