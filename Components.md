@@ -9,7 +9,7 @@ When talking about the component system we have to differentiate between public 
 Components are the primary form of defining reusable UI elements that can be used to compose new UIs in lively.next.
 They are declarative definitions of the structure and appearance of morph hierarchies.
 Components can be defined as standalone or as a derivation from another existing component which enables reusability and avoid style duplications in the system. 
-Components are created by calling the `component()` function with a nested object (representing the structure and style of the morph hierarchy also known as a spec) or a reference to another component followed by the spec object as the second parameter (now acting as a spec that defines which properties are to be overridden from the parent component). 
+Components are created by calling the `component()` function with a nested object (representing the structure and style of the morph hierarchy also known as a **spec**) or a reference to another component followed by the spec object as the second parameter (now acting as a spec that defines which properties are to be overridden from the parent component). 
 Finally we can also define the custom behaviour corresponding to a particular component in the form of view model classes. Once a morph is instantiate from a component, these view model classes are used to instantiate a *view model* which implements the custom behaviour of a morph in a separate object.
 Internally, components are reified as style policies that are wrapped by a *Component Descriptor*. Among other things this allows the system to keep track of derivations and dependencies between component definitions and morphs and keeping them in sync.
 
@@ -20,7 +20,7 @@ Just as the `component()` function `part()` takes a spec of overridden propertie
 The `part` method can also be used within a component definition. In this context, it denotes that a part of the component being defined is actually constructed based on another component in the system. This opens up another possibility of reusing components in the system, by actually embedding derivations of them within other components.
 
 ### master
-Is the property on a morph that points to the style policy that is currently applied to it and its submorphs. This can also be overridden at runtime, however this rarely leads to the desired outcome as it radically resets the entire style of a morph and its submorphs in order to adhere to the new component definition (ignoring any of the overridden properties as part of the `part()` call).
+Is the property on a morph that points to the style policy (= component definition, although in this case only the styling aspect of the definition is important, as the structure of the morph which property is set is not touched) that is currently applied to it and its submorphs. This can also be overridden at runtime, however this rarely leads to the desired outcome as it radically resets the entire style of a morph and its submorphs in order to adhere to the new component definition (ignoring any of the overridden properties as part of the `part()` call).
 
 ### View Model (viewModel)
 Is an object that encapsulates state and behavior of the respective morph hierarchy it is attached to. View models are able to define bindings that listen for events in the morph hierarchy and in turn trigger handlers defined on the view model.
