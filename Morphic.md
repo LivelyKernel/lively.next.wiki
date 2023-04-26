@@ -117,25 +117,3 @@ class ExampleMorph extends Morph {
 #### Initialization and deserialization
 
 When using the `initialize` keyword, the initialize behavior will be executed anew. This happens before any other values are set and does not respect the `after` keyword. That is why one has to make sure that `initialize` functions do not require additional state that may not be supplied at runtime.
-
-# Master Components
-
-In principle the above is enough to create any kind of front end application with Morphic in lively.next. Via composition and subclassing we can implement custom UIs with custom behaviour as needed. There are however several caveats to this approach:
-
-* _**Scalability**_:
-* _**Collaboration with people who do not know how to code**_:
-
-
-# View Models
-
-With morphs and master components in place we are able to manage our styles efficiently and collaboratively work in larger teams with people from different backgrounds. However for more complex behaviour that is tied to a morph it becomes problematic to tie all the corresponding state and code directly to a morph.
-
-For one complex behaviour can be difficult to manage for designers who assemble or alter the component definitions. Imagine for instance a set of controls that manipulates a set of items in another part of a master component (like a shopping cart). The designer now needs to pay attention not to accidentally invoke behaviour of the master component to not accidentally remove elements that were placed as part of the design process. This effectively adds another layer of complexity to the task of designers and we do not want that to interfere with their workflow. Essentially we want to be able to disconnect the custom behaviour from a UI as needed. 
-
->Really? We not default to just initialize a morph for the designer based on the limited set of Morphic classes. Certain subclasses are then ignored. Toggling between the 2 states is also easy by just reinitializing the morph hierarchy in different ways (with scoping or no scoping).
->Alternatively morph subclasses need to be able to run without initializing their model specific code. That way they can still be reliably initialized inside a component definition.
-
-Furthermore binding complex domain models to particular subclasses of morphs can become inconvenient when we want to alter the structure of the UI. 
->Why? just move the type: CustomClass to a different part of the code/scene graph. Done. What if I tie the custom class to a rather peculiar morph type such as Text? Just don't do it. It's a bad design decision. Fullstop.
-
-Also there is a bunch of model specific convenience code that we want to combine in an abstract model superclass that would then need to inherit from a particular Morph class that could never be changed. Defining local methods that override morphic specific ones can also be an issue.
