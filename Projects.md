@@ -33,6 +33,20 @@ After you have created a project, that project will automatically be opened for 
 ### Saving and updating Projects
 
 When you load a Project, it will automatically retrieve the most current version of the project, if it is hosted on GitHub. **Note, that working without internet access currently leads to undefined behavior.**
-You can save your changes by pressing the save button in the topbar of lively.next. A prompt will open where you can describe what changes you made.[^1]
+You can save your changes by pressing the save button in the topbar of lively.next. A prompt will open where you can describe what changes you made.[_Note, that this will also be used as the commit message for this save, as a save is technically nothing other than a commit._]
 
-[^1]: Note, that this will also be used as the commit message for this save, as a save is technically nothing other than a commit.
+![image](https://github.com/LivelyKernel/lively.next/assets/14252419/4bbb9a4b-4402-40de-8d64-a1970af9c272)
+
+[Technical Note: _When saving, you can also choose to bump the minor or major version of the Project. The patch version gets bumped automatically, if you do not pick one of these._]
+
+## Technical Stuff
+
+A Project comes with a bunch of preconfigurations for you to get stuff done easily.
+
+### Build Scripts
+
+We preconfigure your project with a build script that should get you started. You can run that with `npm run build` or `npm run build-minified` respectively.
+
+### CI
+
+When you generate a Project with a remote, we automatically generate a GitHub Action that runs the tests inside of your project on every push.
