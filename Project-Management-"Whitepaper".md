@@ -200,3 +200,16 @@ New assets can be added to the asset manager by dragging files into the window (
 These assets are such that are not stored in the asset manager and therefore do not get stored in the project folder. Remote fonts can be installed into the project via the Rich Text Control in the right side bar, where we allow to remote install new fonts from the font drop down. Remote fonts are fetched and loaded via an ensureFont() call that gets automatically updated inside the index.js of the project folder.
 
 Remote images can be imported via entering a URL into the image property in the right side bar, or by dragging an image via html5 drag and drop into the world. In that case lively.next instantiates an image morph automatically that has the image url property pointing to the dragged image. This can then in turn be incorporated into component definitions.
+
+## Future Work on Programming Tools
+
+The final area where we are revisiting is the tool collection that support the programmers in working with the projects.
+
+### System Debugger
+
+### Improve import management of modules
+
+* Deleting modules should notify dependants and allow us to resolve issues this causes
+* Unsuccessful module load should be more clear from the browser (initialization state of module);
+
+### Quo Vadis Object Editor?
