@@ -1,0 +1,1 @@
+- `joinRoom` is ephemeral, i.e., when a client looses connection all rooms it joined are lost. For example, when a client is in room `test`, it will need to rejoin the room explicitly when the server gets restarted!
