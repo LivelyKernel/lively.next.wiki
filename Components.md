@@ -1,3 +1,11 @@
+# Best Practices and Known Pitfalls working with Components
+
+## Setter inside of the `ViewModel` class vs. `onRefresh`
+
+Coming from `lively.morphic` one might be tempted to extensively user `setters` inside of the `properties` of a ViewModel. However, when working with components, this has a significant downsise, as soon as the setters logic should interact with the `View`: There are no guarantees regarding the existence of the `View` or when it might be created.
+
+The solution to this is to favor the `onRefresh` method of the `ViewModel`. It gets called each time a declared property of the `ViewModel` changes. It gets the name of the changed property as a parameter (as string). It is guaranteed, that this method does not get invoked before the `View` is present, i.e., after `viewDidLoad` was called.
+
 # Glossary
 
 Let's take a look at the core abstractions when working with components in lively.next.
