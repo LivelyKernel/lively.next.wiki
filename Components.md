@@ -1,5 +1,9 @@
 # Best Practices and Known Pitfalls working with Components
 
+## Property Reconciliation
+
+Usually, all properties changing on a components or its building blocks when opened in editing mode are reconciled into the code. **This does not hold for properties start with an underscore!**. Those are never reconciled. The reason for this being that properties starting with an underscore are "internal" properties, by convention. 
+
 ## Setter inside of the `ViewModel` class vs. `onRefresh`
 
 Coming from `lively.morphic` one might be tempted to extensively user `setters` inside of the `properties` of a ViewModel. However, when working with components, this has a significant downsise, as soon as the setters logic should interact with the `View`: There are no guarantees regarding the existence of the `View` or when it might be created.
